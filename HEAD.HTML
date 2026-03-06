@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reviewer 2025-2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Lora:italic,wght@0,400;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary-red: #c62828;   /* Strong crimson red */
+      --accent-dark: #8b0000;   /* Dark maroon */
+      --bg-gradient: linear-gradient(135deg, #fff0f0, #ffe5e5);
+      --card-bg: #ffffff;
+      --soft-gray: #d9d9d9;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-gradient);
+      margin: 0;
+      padding: 50px 20px;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .reviewer-card {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 60px;
+      border-radius: 25px;
+      box-shadow: 0 15px 45px rgba(0,0,0,0.12);
+      border-top: 12px solid var(--primary-red);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .reviewer-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 55px rgba(198,40,40,0.25);
+    }
+
+    h1 {
+      color: var(--primary-red);
+      text-align: center;
+      font-size: 3rem;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+      letter-spacing: 4px;
+    }
+
+    .intro {
+      font-family: 'Lora', serif;
+      font-size: 1.3rem;
+      color: #555;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .divider {
+      border: none;
+      height: 2px;
+      background: linear-gradient(to right, transparent, var(--soft-gray), transparent);
+      margin: 40px 0;
+    }
+
+    .section-title {
+      color: var(--accent-dark);
+      font-size: 1.4rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 25px;
+      display: block;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      margin: 15px 0;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: var(--accent-dark);
+      font-weight: 600;
+      padding: 14px 30px;
+      background: #fff0f0;
+      border-radius: 12px;
+      display: inline-block;
+      transition: all 0.3s ease;
+      border-left: 6px solid var(--primary-red);
+    }
+
+    .nav-link:hover {
+      background: var(--primary-red);
+      color: white;
+      transform: translateX(15px);
+      box-shadow: 0 6px 18px rgba(198,40,40,0.35);
+    }
+
+    .welcome-msg {
+      background: #ffdddd;
+      padding: 14px 30px;
+      border-radius: 10px;
+      display: inline-block;
+      font-weight: bold;
+      color: var(--accent-dark);
+      font-size: 1.1rem;
+      margin-top: 15px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 25px;
+      background: var(--primary-red);
+      color: #fff;
+      font-weight: 600;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background: var(--accent-dark);
+      box-shadow: 0 5px 15px rgba(198,40,40,0.3);
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #666;
+      margin-top: 25px;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="reviewer-card">
+    <header>
+      <h1>My Reviewer!</h1>
+      <p class="intro"><em>Academic Year 2025 - 2026</em></p>
+    </header>
+
+    <div class="divider"></div>
+
+    <section>
+      <p>
+        Welcome to my comprehensive reviewer for the school year. 
+        These notes are designed to keep me organized and help me excel in my TVL studies.
+      </p>
+      <p class="welcome-msg">Hi, hello, mabuhay! 👋</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <nav>
+      <span class="section-title">Grade</span>
+      <ul>
+        <li><a href="TVL - 11.html" class="nav-link">💟 Grade 11 - Reviewer</a></li>
+      </ul>
+    </nav>
+
+    <div class="divider"></div>
+
+    <!-- Back to Portfolio Button -->
+    <div style="text-align:center;">
+      <a href="Portfolio.html" class="back-btn">⬅ Back to Portfolio</a>
+    </div>
+
+    <footer>
+      Created by Ethan | Keep Grinding!
+    </footer>
+  </div>
+
+</body>
+</html>
